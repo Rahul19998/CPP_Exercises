@@ -1,0 +1,25 @@
+(∗2) Draw a graph of the integer and fundamental types where a type points to another type if
+all values of the first can be represented as values of the second on every standards-conform-
+ing implementation. Draw the same graph for the types on your favorite implementation.
+
+Answer 
+Size of int: 4 bytes
+Size of long long: 8 bytes
+Size of float: 4 bytes
+Size of double: 8 bytes
+Size of long double: 16 bytes
+Size of bool: 1 bytes
+Size of char: 1 bytes
+Size of wchar_t: 4 bytes
+
+
+Size of enum Color: 4 bytes
+Size of int*: 8 bytes
+Size of double*: 8 bytes
+Size of char*: 8 bytes
+
+=====================================================================================================
+
+bool ===> char ===> wchar_t ===> short ====> int ===> long long ===>
+                                                 ===> double ===> long double
+
